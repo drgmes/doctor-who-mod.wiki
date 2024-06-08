@@ -52,4 +52,4 @@
 
 9. You're in flight!
 
-   > Sometimes the TARDIS may not land at the coordinates you have chosen (for example, if there is lava there, or the exit doors outside will be blocked). It is possible to set a flight mode that ignores these "safety systems". More information about this is written on the "[TARDIS Controls](https://github.com/drgmes/doctor-who-mod/wiki/TARDIS-Controls)" page.
+   > Sometimes the TARDIS may not land at the coordinates you have chosen (for example, if there is lava there, or the exit doors outside will be blocked). It is possible to set a flight mode that ignores these "safety systems". More information about this is written on the "[TARDIS Controls](https://github.com/drgmes/doctor-who-mod/wiki/TARDIS-Controls#vertical-scanning-mode-button)" page.
