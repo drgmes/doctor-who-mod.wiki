@@ -25,20 +25,20 @@ The Monitor provides basic information about the TARDIS systems, such as:
 
 The features presented above are not final and may be added or removed.
 
-### Settings
+## Settings
 WIP
 
-### Waypoints
+## Waypoints
 WIP
 
-### Researcher
+## Researcher
 WIP
 
-### Console Rooms
+## Console Rooms
 The TARDIS owner can upgrade the main console room to another one.
 > WARNING: Upgrading a room will destroy any blocks you placed or items in containers within that room.
 
-### External Monitor
+## External Monitor
 WIP
 
 <img src="https://i.imgur.com/qJdAZmh.png" width="50%"/><img src="https://i.imgur.com/AYT3nWN.png" width="50%"/><br><br>
@@ -120,19 +120,43 @@ Available modes:
 * Direct
 * None <br><br>
 
-### Top
+## Top
 The TARDIS will try to find a safe place by first looking above the targeted coordinates, if not found, looking below (useful if you want to land on the highest place).
 
-### Bottom
+## Bottom
 The TARDIS will try to find a safe place by first looking below the targeted coordinates, if not found, looking above (useful if you want to land somewhere in the caves).
 
-### Direct
+## Direct
 The TARDIS will not attempt to find a safe location and will throw an error.
 
-### None
+## None
 The TARDIS will not check whether the area is safe before entrance (the requirement for two suitable blocks for the TARDIS itself and in front of entrance remains, only the "ground" block check is disabled). Thus, you can land right in the air.
 
 ***
 > Using the Direct and None modes you can land into another TARDIS (if it does not have shields activated).
 
 <img src="https://i.imgur.com/ZmjWpYO.png" width="100%"/><br><br>
+
+# Materialization button
+
+`Left-Click` `Right-Click`
+
+This button controls the materialization state of the TARDIS. This allows the TARDIS to be dematerialized from the world without having to flight. A **Left-Click** materializes the TARDIS, a **Right-Click** - dematerializes.
+
+<img src="https://i.imgur.com/mjkmq5E.png" width="100%"/><br><br>
+
+# Starter lever
+
+`Left-Click` `Right-Click`
+
+This lever activates the TARDIS dematerialization system, and immediately after, the TARDIS flight system. If the TARDIS is already dematerialized, it immediately starts flight. A **Left-Click** starts the flight, a **Right-Click** - stops.
+
+<img src="https://i.imgur.com/NRVGe2h.png" width="100%"/><br><br>
+
+# Handbrake lever
+
+`Left-Click` `Right-Click`
+
+This lever, when activated, prevents the flight system from starting. A **Left-Click** activates the handbrake, a **Right-Click** - deactivates. Can only be used by the owner of the TARDIS or those who have the appropriate key.
+
+<img src="https://i.imgur.com/er6YJqI.png" width="100%"/><br><br>
