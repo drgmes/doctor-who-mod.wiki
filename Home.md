@@ -1,10 +1,15 @@
 <div align="center" style="text-align: center;">
-![](https://i.imgur.com/e0tBJqh.png)
 
-</div>
+![](https://i.imgur.com/e0tBJqh.png)
 
 Welcome to the Doctor Who Minecraft Mod wiki!<br>
 Here you can find information and tips about the mechanics that are currently available in the mod.
+
+</div>
+
+<br><br>
+***
+<br>
 
 # First steps
 
@@ -28,4 +33,3 @@ Next, you can prepare the necessary system chips in advance before heading into 
 
 * Directional Unit<br><br>
 ![](https://i.imgur.com/6TLiMWK.png)
-
