@@ -46,7 +46,7 @@
 
 8. Then **Left-Click** on the starter (_**Right-Click** always stops the flight, so if the TARDIS is already landed, you will receive a corresponding notification_).
 
-   > Different controls have different responses to left and right mouse clicks. Some react the same to left and right clicks. Some only turn on with a left click, and only turn off with a right click. Some, for example, coordinate levers, increase the value with the left mouse button, and decrease it with the right mouse button. More information about this is written on the "[TARDIS Controls](https://github.com/drgmes/doctor-who-mod/wiki/TARDIS-Controls)" page.
+   > Different controls have different responses to left and right mouse clicks. Some react the same to left and right clicks. Some only turn on with a left click, and only turn off with a right click. Some, for example, coordinate levers, increase the value with the left mouse button, and decrease it with the right mouse button. More information about this is written on the "[TARDIS Controls](https://github.com/drgmes/doctor-who-mod/wiki/TARDIS-Controls#starter-lever)" page.
 
    ![](https://i.imgur.com/NRVGe2h.png)<br><br>
 
