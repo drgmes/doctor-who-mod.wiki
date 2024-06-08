@@ -1,7 +1,7 @@
 > &nbsp;&nbsp;&nbsp;&nbsp;_Required items_:
 > * Engineer Table
 > * TARDIS Key
-> * Repair kit
+> * Repair Kit
 > * Dematerialization Circuit
 > * Directional Unit
 
