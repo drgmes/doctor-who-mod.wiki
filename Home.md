@@ -14,4 +14,6 @@ Here you can find information and tips about the mechanics that are currently av
 ***
 <br>
 
-
+# For Users
+* [First Steps](https://github.com/drgmes/doctor-who-mod/wiki/First-Steps)
+* [TARDIS Controls](https://github.com/drgmes/doctor-who-mod/wiki/TARDIS-Controls)
