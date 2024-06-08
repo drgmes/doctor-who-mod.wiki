@@ -219,7 +219,8 @@ Adds the "Slow Falling" effect to players, as well as "Levitation" if the player
 ## Special
 Removes the effects of "Blindness", "Darkness" and "Wither".
 
-<img src="https://i.imgur.com/ArzHaNp.png" width="16.66%"/><img src="https://i.imgur.com/FIaROcg.png" width="16.66%"/><img src="https://i.imgur.com/8VmJNi3.png" width="16.66%"/><img src="https://i.imgur.com/YL78i88.png" width="16.66%"/><img src="https://i.imgur.com/PVl451s.png" width="16.66%"/><img src="https://i.imgur.com/oL8lWwC.png" width="16.66%"/><br><br>
+<img src="https://i.imgur.com/ArzHaNp.png" width="33.33%"/><img src="https://i.imgur.com/FIaROcg.png" width="33.33%"/><img src="https://i.imgur.com/8VmJNi3.png" width="33.33%"/>
+<img src="https://i.imgur.com/YL78i88.png" width="33.33%"/><img src="https://i.imgur.com/PVl451s.png" width="33.33%"/><img src="https://i.imgur.com/oL8lWwC.png" width="33.33%"/><br><br>
 
 # Fuel Harvesting button
 
@@ -236,3 +237,11 @@ This control switches harvesting of the fuel required for TARDIS flight. Disable
 This control switches harvesting of the energy. If the TechReborn (fabric) mod is present, the TARDIS is able to store energy from this mod, receiving it when the button is activated and releasing it always. Energy can be transferred through the Console Unit block, through the outer shell or through rondel blocks (purchased from the engineer).
 
 <img src="https://i.imgur.com/4GRV1xc.png" width="100%"/><br><br>
+
+# Sonic screwdriver slot
+
+`Any-Click`
+
+This slot stores a sonic screwdriver and assigns it to itself. The assigned sonic screwdriver can use some modes that require an assigned TARDIS.
+
+<img src="https://i.imgur.com/hL7zDjI.png" width="100%"/><br><br>
