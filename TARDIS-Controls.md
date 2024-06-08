@@ -219,8 +219,9 @@ Adds the "Slow Falling" effect to players, as well as "Levitation" if the player
 ## Special
 Removes the effects of "Blindness", "Darkness" and "Wither".
 
-<img src="https://i.imgur.com/ArzHaNp.png" width="33.33%"/><img src="https://i.imgur.com/FIaROcg.png" width="33.33%"/><img src="https://i.imgur.com/8VmJNi3.png" width="33.33%"/>
-<img src="https://i.imgur.com/YL78i88.png" width="33.33%"/><img src="https://i.imgur.com/PVl451s.png" width="33.33%"/><img src="https://i.imgur.com/oL8lWwC.png" width="33.33%"/><br><br>
+<img src="https://i.imgur.com/ArzHaNp.png" width="50%"/><img src="https://i.imgur.com/FIaROcg.png" width="50%"/>
+<img src="https://i.imgur.com/8VmJNi3.png" width="50%"/><img src="https://i.imgur.com/YL78i88.png" width="50%"/>
+<img src="https://i.imgur.com/PVl451s.png" width="50%"/><img src="https://i.imgur.com/oL8lWwC.png" width="50%"/><br><br>
 
 # Fuel Harvesting button
 
@@ -240,7 +241,7 @@ This control switches harvesting of the energy. If the TechReborn (fabric) mod i
 
 # Sonic screwdriver slot
 
-`Any-Click`
+`Right-Click`
 
 This slot stores a sonic screwdriver and assigns it to itself. The assigned sonic screwdriver can use some modes that require an assigned TARDIS.
 
