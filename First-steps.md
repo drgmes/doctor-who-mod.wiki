@@ -1,5 +1,3 @@
-# First steps
-
 > &nbsp;&nbsp;&nbsp;&nbsp;_Required items_:
 > * Engineer Table
 > * TARDIS Key
