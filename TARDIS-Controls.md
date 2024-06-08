@@ -160,3 +160,79 @@ This lever activates the TARDIS dematerialization system, and immediately after,
 This lever, when activated, prevents the flight system from starting. A **Left-Click** activates the handbrake, a **Right-Click** - deactivates. Can only be used by the owner of the TARDIS or those who have the appropriate key.
 
 <img src="https://i.imgur.com/er6YJqI.png" width="100%"/><br><br>
+
+# Doors lever
+
+`Any-Click`
+
+This lever remotely opens/closes doors.
+
+<img src="https://i.imgur.com/SY977Rr.png" width="100%"/><br><br>
+
+# External Light lever
+
+`Any-Click`
+
+This lever switches the external light (may have no effect with mods that rewrite the lighting logic in the game).
+
+<img src="https://i.imgur.com/9L5ed47.png" width="100%"/><br><br>
+
+# Shields lever
+
+`Any-Click`
+
+This lever activates external shields that repel mobs and projectiles, and also protect against intrusion by other TARDISes. When enabled, may enable additional shield effects (see below).
+
+<img src="https://i.imgur.com/gGIaBUS.png" width="100%"/><br><br>
+
+# Shield Effects buttons
+
+`Any-Click`
+
+If shields are enabled, you can enable additional effects that will operate within the radius of the shields.
+
+Available effects:
+* Oxygen
+* Fire-proof
+* Medical
+* Mining
+* Gravitation
+* Special <br><br>
+
+The effects presented above are not final and may be added or removed.
+
+## Oxygen
+Adds the "Water Breathing" effect to players, allowing them to breathe underwater.
+
+## Fire-proof
+Adds the “Fire Resistance” effect to players, allowing them to be in fire and lava.
+
+## Medical
+Adds the "Regeneration" effect to players, and also removes the effects of nausea and poisoning.
+
+## Mining
+Adds the "Haste" effect to players and also removes the "Mining Fatigue" effect.
+
+## Gravitation
+Adds the "Slow Falling" effect to players, as well as "Levitation" if the player is not sneaking, allowing them to fly around the TARDIS. Useful when the TARDIS has landed in the air.
+
+## Special
+Removes the effects of "Blindness", "Darkness" and "Wither".
+
+<img src="https://i.imgur.com/ArzHaNp.png" width="16.66%"/><img src="https://i.imgur.com/FIaROcg.png" width="16.66%"/><img src="https://i.imgur.com/8VmJNi3.png" width="16.66%"/><img src="https://i.imgur.com/YL78i88.png" width="16.66%"/><img src="https://i.imgur.com/PVl451s.png" width="16.66%"/><img src="https://i.imgur.com/oL8lWwC.png" width="16.66%"/><br><br>
+
+# Fuel Harvesting button
+
+`Any-Click`
+
+This control switches harvesting of the fuel required for TARDIS flight. Disabled every time the dematerialization or flight system is started.
+
+<img src="https://i.imgur.com/0UcJO6P.png" width="100%"/><br><br>
+
+# Energy Harvesting button (WIP, BETA)
+
+`Any-Click`
+
+This control switches harvesting of the energy. If the TechReborn (fabric) mod is present, the TARDIS is able to store energy from this mod, receiving it when the button is activated and releasing it always. Energy can be transferred through the Console Unit block, through the outer shell or through rondel blocks (purchased from the engineer).
+
+<img src="https://i.imgur.com/4GRV1xc.png" width="100%"/><br><br>
