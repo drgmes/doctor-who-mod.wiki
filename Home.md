@@ -2,6 +2,9 @@
 
 ![](https://i.imgur.com/e0tBJqh.png)
 
+[![](https://cf.way2muchnoise.eu/short_884515.svg)](https://www.curseforge.com/minecraft/mc-mods/dwm)
+[![](https://cf.way2muchnoise.eu/versions/884515_all.svg)](https://www.curseforge.com/minecraft/mc-mods/dwm/files)
+
 Welcome to the Doctor Who Minecraft Mod wiki!<br>
 Here you can find information and tips about the mechanics that are currently available in the mod.
 
@@ -14,7 +17,7 @@ Here you can find information and tips about the mechanics that are currently av
 # First steps
 
 > &nbsp;<br>
-> _Required items_:
+> &nbsp;&nbsp;&nbsp;&nbsp;_Required items_:
 > * Engineer Table
 > * TARDIS Key
 > * Repair kit
@@ -26,7 +29,7 @@ First, you must craft an Engineer Table and place it near an unemployed villager
 
 ![](https://i.imgur.com/Qc1WesX.png)
 
-Next, you can prepare the necessary system chips in advance before heading into the TARDIS, namely:
+Next, you can prepare the necessary system chips in advance before going into the TARDIS:
 
 * Dematerialization Circuit<br><br>
 ![](https://i.imgur.com/1OH0BRU.png)
