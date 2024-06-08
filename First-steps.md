@@ -40,7 +40,7 @@
 
 7. Once you have enough fuel, you will be able to travel on TARDIS. Enter the coordinates manually (_three levers in the middle on the back panel_) or select the desired biome/structure nearby current selected coordinates through the telepathic interface and the TARDIS will find the necessary coordinates itself.<br><br>
 
-   <img src="https://i.imgur.com/F0EH1oO.png" width="33.33%"/><img src="https://i.imgur.com/IYqSTib.png" width="33.33%"/><img src="https://i.imgur.com/USG8Mhz.png" width="33.33%"/><br><br>
+   <img src="https://i.imgur.com/Qd0QpOy.png" width="33.33%"/><img src="https://i.imgur.com/KVlbLN2.png" width="33.33%"/><img src="https://i.imgur.com/ib1sZ98.png" width="33.33%"/><br><br>
 
    <img src="https://i.imgur.com/lcLo6Up.png" width="50%"/><img src="https://i.imgur.com/W6dPiL3.png" width="50%"/><br><br>
 
