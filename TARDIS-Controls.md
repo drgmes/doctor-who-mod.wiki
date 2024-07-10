@@ -17,7 +17,7 @@ The Monitor provides basic information about the TARDIS systems, such as:
 * fuel and energy level<br><br>
 
 **Right-Click** on the Monitor will open a menu with the following features:
-* Settings (WIP)
+* External Shell
 * Waypoints (WIP)
 * Researcher (WIP)
 * Console Rooms
@@ -25,8 +25,8 @@ The Monitor provides basic information about the TARDIS systems, such as:
 
 The features presented above are not final and may be added or removed.
 
-## Settings
-WIP
+## External Shell
+The TARDIS owner can change the external shell to another one.
 
 ## Waypoints
 WIP
