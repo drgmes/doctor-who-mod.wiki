@@ -34,7 +34,7 @@
 
    ![](https://i.imgur.com/HuwLtgV.png)<br><br>
 
-6. Then, enable the Fuel Harvesting option on the Console Unit panel. You can see how much fuel you have by switching the monitor to page 2, "Fuel Level (AE)" point.<br><br>
+6. (_**DEPRECATED** since version 1.0.15_) Then, enable the Fuel Harvesting option on the Console Unit panel. You can see how much fuel you have by switching the monitor to page 2, "Fuel Level (AE)" point.<br><br>
 
    <img src="https://i.imgur.com/dh22nae.png" width="50%"/><img src="https://i.imgur.com/BgnF0Va.png" width="50%"/><br><br>
 
