@@ -223,7 +223,7 @@ Removes the effects of "Blindness", "Darkness" and "Wither".
 <img src="https://i.imgur.com/8VmJNi3.png" width="50%"/><img src="https://i.imgur.com/YL78i88.png" width="50%"/>
 <img src="https://i.imgur.com/PVl451s.png" width="50%"/><img src="https://i.imgur.com/oL8lWwC.png" width="50%"/><br><br>
 
-# (_**DEPRECATED** since version 1.0.15_) Fuel Harvesting button
+# Fuel Harvesting button (_**DEPRECATED** since version 1.0.15_)
 
 `Any-Click`
 
@@ -231,7 +231,7 @@ This control switches harvesting of the fuel required for TARDIS flight. Disable
 
 <img src="https://i.imgur.com/0UcJO6P.png" width="100%"/><br><br>
 
-# (_**DEPRECATED** since version 1.0.15_) Energy Harvesting button (WIP, BETA)
+# Energy Harvesting button (_**DEPRECATED** since version 1.0.15_)
 
 `Any-Click`
 
